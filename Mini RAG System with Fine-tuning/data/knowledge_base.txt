@@ -1,0 +1,14 @@
+Q: What is Retrieval-Augmented Generation (RAG)?
+A: RAG is a technique that enhances Large Language Models (LLMs) by retrieving relevant data from external sources (like documents or databases) and feeding it into the model's prompt. This allows the model to answer questions based on specific, up-to-date, or private information that it wasn't trained on, effectively reducing hallucinations.
+
+Q: How does a Vector Database work?
+A: A Vector Database stores data as valid high-dimensional vectors (embeddings). When you search, it converts your query into a vector and finds the "nearest neighbors" in the vector space, usually using metrics like Cosine Similarity or Euclidean Distance. This enables semantic search—finding things that mean the same, not just keyword matches.
+
+Q: What is the difference between Fine-Tuning and RAG?
+A: Fine-tuning involves retraining the model's weights on a specific dataset to learn a new pattern or style. RAG, on the other hand, doesn't change the model; it just provides relevant context dynamically at inference time. RAG is better for factual accuracy on changing data, while fine-tuning is better for adapting a model's behavior or domain-specific language.
+
+Q: Explain the concept of 'Embedding'.
+A: An embedding is a numerical representation of a piece of text (or image) as a dense vector of floating-point numbers. Usefully, text with similar meanings will have vectors that are close together in the vector space. Models like BERT or those from Sentence-Transformers are commonly used to create these.
+
+Q: What is 'Hallucination' in LLMs?
+A: Hallucination is when an LLM generates a response that sounds confident and plausible but is factually incorrect or nonsensical. It happens because the model predicts the next statistically likely word, not necessarily the truth. RAG helps mitigate this by grounding the model's response in retrieved facts.

@@ -1,0 +1,22 @@
+Jane Doe
+Software Engineer
+
+Summary:
+Passionate Python developer with 3 years of experience in backend development and AI integration.
+Loves building tools that help people work smarter.
+
+Skills:
+- Python, Django, Flask
+- OpenAI API, LangChain
+- SQL, PostgreSQL
+- Git, Docker
+
+Experience:
+Backend Developer at TechSolutions (2022-Present):
+- Built scalable REST APIs using Django.
+- Integrated LLM features for customer support automation.
+- Optimized database queries, reducing load times by 30%.
+
+Jr. Developer at StartUp Inc (2020-2022):
+- Developed internal tools with Python scripts.
+- Managed cloud deployment on AWS.
